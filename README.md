@@ -70,8 +70,9 @@ background-file-location=/usr/local/share/lightdm-wayland-greeter/img/back.jpg
 .75
 
 * Fixed all files for rebranding
+* Changed cage's behavior to extend over all monitors instead of only remembering the last attached monitor
 * Rebranded project to reflect overall goal
-* Begin work on 1.0 alpha build
+* Began work on 1.0 alpha build
 
 .60
 
