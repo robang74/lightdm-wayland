@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=Unicorn Greeter (Wayland)
+Name=LightDM Wayland Greeter (Wayland)
 Comment=Small and simple LightDM Greeter written in Python, using Cage (Wayland)
-Exec=cage -m last -s -d lightdm-unicorn-greeter.py
+Exec=cage -m last -s -d lightdm-wayland-greeter.py
 Type=Application
 X-LightDM-Session-Type=wayland
 
-Name[en_US]=lightdm-lightdm-unicorn-greeter.desktop
+Name[en_US]=lightdm-lightdm-wayland-greeter.desktop

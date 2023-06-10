@@ -23,12 +23,12 @@ from gi.repository import GdkPixbuf
 from gi.repository import LightDM
 
 DEFAULT_SESSION = "sway"
-UI_FILE_LOCATION = "/usr/local/share/lightdm-unicorn-greeter/lightdm-unicorn-greeter.ui"
-BACKGROUND_FILE_LOCATION = "/usr/local/share/lightdm-unicorn-greeter/img/back.jpg"
+UI_FILE_LOCATION = "/usr/local/share/lightdm-wayland-greeter/lightdm-wayland-greeter.ui"
+BACKGROUND_FILE_LOCATION = "/usr/local/share/lightdm-wayland-greeter/img/back.jpg"
 SESSION_TYPE = "session_type_label"
 
 # read the cache
-cache_dir = (Path.home() / ".cache" / "lightdm-unicorn-greeter")
+cache_dir = (Path.home() / ".cache" / "lightdm-wayland-greeter")
 cache_dir.mkdir(parents=True, exist_ok=True)
 state_file = (cache_dir / "state")
 state_file.touch()
@@ -55,7 +55,7 @@ def set_password_visibility(visible):
         password_label.hide()
 
 
-def read_config(gtk_settings, config_file="/etc/lightdm/lightdm-unicorn-greeter.conf"):
+def read_config(gtk_settings, config_file="/etc/lightdm/lightdm-wayland-greeter.conf"):
     """Read the configuration from the file."""
     if not os.path.isfile(config_file):
         return
@@ -139,7 +139,7 @@ def dm_authentication_complete_cb(greeter):
         else:
             # autentication complete, but unsucessful:
             # likely, the password was wrong
-            message_label.set_text("You don't get the unicorn!")
+            message_label.set_text("You don't get the wayland!")
             print("login failed", file=sys.stderr)
 
 
